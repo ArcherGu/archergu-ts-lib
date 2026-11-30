@@ -1,3 +1,5 @@
+minimumReleaseAgeExcludePrune: true
+
 trustPolicy: no-downgrade
 trustPolicyExclude:
   - semver@6.3.1
@@ -18,11 +20,17 @@ minimumReleaseAgeExclude:
 
 overrides:
   '@conventional-changelog/git-client@<2.0.0': ^2.0.0
+  brace-expansion@>=4.0.0 <5.0.11: ^5.0.11
   esbuild@>=0.27.3 <0.28.1: ^0.28.1
+  handlebars@>=3.0.0 <=4.7.9: ^4.7.10
   nanoid@<3.3.16: ^3.3.16
   nanoid@<3.3.18: ^6.0.0
   postcss@<=8.5.17: ^8.5.18
   postcss@<=8.5.22: ^8.5.23
+  source-map-js@>=1.0.0 <1.2.2: ^1.2.2
+  tinypool@<2.1.2: ^2.1.2
   vite@>=7.0.0 <=7.3.1: ^8.0.0
   vite@>=7.0.0 <=7.3.4: ^8.0.0
   vite@>=7.1.0 <=7.3.1: ^8.0.0
+  vite@>=8.2.0 <=8.2.3: ^8.2.4
+  zod@<4.6.6: ^4.6.6
