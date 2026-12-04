@@ -1,7 +1,7 @@
 {
   "name": "archergu-ts-lib",
   "version": "0.0.0",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "description": "Archer's typescript library template",
   "author": "ArcherGu",
   "license": "MIT",
@@ -28,7 +28,7 @@
     "eslint": "^10.16.0",
     "lint-staged": "^17.6.3",
     "simple-git-hooks": "^2.14.0",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.8",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "vitest": "^5.1.2"
   },
